@@ -9,7 +9,7 @@ Realiza una web con Bootstrap 5 para anunciar la fiesta de la noche de Halloween
 ### Se pide
 
 - Mínimo 5 páginas, con navegación entre ellas.
-- Debe contarse cómo es el garito y cómo es la fiesta de Halloween.
+- Debe contarse cómo es el garito y cómo es la fiesta de Noche vieja.
 - La web debe ser responsive.
 - Utilizar todo lo visto en clase de Bootstrap, y más — se valora ir más allá de lo mínimo.
 
