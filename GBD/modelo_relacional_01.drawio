@@ -141,7 +141,7 @@
             <mxRectangle height="30" width="30" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="OFmzf621gDc9Tb_EHLoD-5" parent="OFmzf621gDc9Tb_EHLoD-3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;" value="1 5045654354T Begoña 300 " vertex="1">
+        <mxCell id="OFmzf621gDc9Tb_EHLoD-5" parent="OFmzf621gDc9Tb_EHLoD-3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;" value="1 5045654354T Begoña 300 2 " vertex="1">
           <mxGeometry height="30" width="280" x="30" as="geometry">
             <mxRectangle height="30" width="280" as="alternateBounds" />
           </mxGeometry>
@@ -162,8 +162,11 @@
             <mxRectangle height="30" width="150" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="OFmzf621gDc9Tb_EHLoD-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2 Administración Madrid" vertex="1">
+        <mxCell id="OFmzf621gDc9Tb_EHLoD-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2 Administración Madrid&lt;div&gt;3 Botánica Cuenca&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="140" x="70" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="OFmzf621gDc9Tb_EHLoD-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2 54054554J Chema 250 1&lt;div&gt;3 50498289K Vitorio 280 2&lt;/div&gt;&lt;div&gt;4 4637644M Isabelita 500 3&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="380" y="340" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
