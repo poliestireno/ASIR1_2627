@@ -23,9 +23,13 @@ Cada pantalla tendrá dos o más botones para que el jugador pueda optar por lo 
 ### Entrega
 
 - Foto del papel del diseño de las pantallas.
-- Subir todos los archivos del proyecto a una carpeta de Drive. Compartir la carpeta (botón derecho → obtener enlace) e incluir el enlace en el comentario de la entrega — asegurarse de que se puede ver desde el dominio de la institución La Salle.
+- Poner en git público para probar y en git privado los archivos fuente.
 
 A divertirse.
+
+Ejemplo de árbol de diseño:
+<img width="1057" height="561" alt="Screenshot from 2026-12-15 09-04-50" src="https://github.com/user-attachments/assets/f263025a-8afd-4de0-a851-dcdb33911291" />
+
 
 **FIN ENUNCIADO**
 
